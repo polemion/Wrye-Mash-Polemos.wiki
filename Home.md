@@ -240,7 +240,7 @@ Polemos: Wrye Mash is written in python and uses the wxPython GUI library to pro
 
 <span style="color: rgb(204, 102, 0);"></span>
 
-![settings](images/settings.jpg)
+![settings](https://github.com/polemion/Wrye-Mash-Polemos/blob/master/Mopy/images/settings.jpg)
 
 To open the settings window, click on the gear disk icon at the bottom left of Mash window (the icon in the leftmost part of the status bar).
 
@@ -249,19 +249,19 @@ To open the settings window, click on the gear disk icon at the bottom left of M
 *   On the interface settings you may also select a theme, a highlight effect list effect and some more (self explained) options.
 *   You need to have enabled at least one type of menu (Menubar or Columns) before you are allowed to save your settings.
 
-![](images/settings2.jpg)
+![](https://github.com/polemion/Wrye-Mash-Polemos/blob/master/Mopy/images/settings2.jpg)
 
 *   On the paths tab the two main options are the Morrowind install directory and the installers directory.
 *   The optional paths can be skipped as they are not necessary.
 *   Enter a new path in the text field or click the button on the right of the field to change the defined directory.
 *   If TES3cmd is in the correct location a blue detected message is shown. Click "Re-Check" to recheck it.
 
-![](images%5Csettings3.jpg "Defaults")
+![](https://github.com/polemion/Wrye-Mash-Polemos/blob/master/Mopy/images/settings3.jpg "Defaults")
 
 *   On the defaults tab you may enable/disable various Mash warnings (by default they are all enabled).
 *   Reset the columns widths of all the displayed lists in Wrye Mash to their default settings.
 
-![ ](images%5Csettings4.jpg "Advanced")
+![ ](https://github.com/polemion/Wrye-Mash-Polemos/blob/master/Mopy/images/settings4.jpg "Advanced")
 
 *   "Use 7zip to calculate crc32 for large files...": If this is selected, Mash will also use the 7z executable to calculate large files crc32 values. This may speed up times in some configurations. Check it out.
 
@@ -281,7 +281,7 @@ To open the settings window, click on the gear disk icon at the bottom left of M
 
 <span style="color: rgb(204, 102, 0);"></span>
 
-![](images/utilities.jpg)  
+![](https://github.com/polemion/Wrye-Mash-Polemos/blob/master/Mopy/images/utilities.jpg)  
 _The utilities in Wrye Mash aren't limited to executable files. It is possible to launch anything from the utilities tab. Even batch files or commands, and mish commands.  
 In the list on the left of the tab, you can see the utilities available. There are no default utilities configured. You have to do this yourself._
 
@@ -339,7 +339,7 @@ _If you want to use mish.py and you don't have unpacked Wrye Mash sources, you c
 
 * * *
 
-![](images/installers.jpg)  
+![](https://github.com/polemion/Wrye-Mash-Polemos/blob/master/Mopy/images/installers.jpg)  
 
 _The Installers tab provides a mod package installer facility (called Bain). It makes mod installation simpler, and perhaps more importantly, it mades mod UN-installation simple and safe. It's also useful for resolving resource file conflicts between different mods. Bain has been backported from an old version of Wrye Bash -- hence the name "Bain", aka Bash Installers. (Yes, I probably should call it "Main", but that would be too boring.) If you're familiar with Timeslip's OBMM or MWMM, then Bain is fairly similar, but has some substantial advantages (and some disadvantages) compared to them. For a comparison, search the web for Bash vs. OBMM._  
 <span style="color: rgb(51, 0, 153);"></span>
@@ -553,7 +553,7 @@ _The following commands are available from the_ __packages_ context menu._
 *   **Duplicate**: Duplicate package.
 *   **Delete**: Delete the package(s).
 *   **Repack:** _This is a new function since Wrye Mash v99 (Polemos). When you right click an installer package you may select "Repack" to repack an installer package. After selecting the repack option the package explorer will open up, and in there you may select the mod's root (the base directory of the mod) by right clicking on the folder you believe it must be the root of the mod and selecting it. Afterwards by clicking the "OK" button the explorer will close and the repack process will begin. When it finishes a new package prefixed by "repack" and followed by the source package name will appear at the bottom of the Installers list._
-*   ![](images/repack.jpg "Repack")
+*   ![](https://github.com/polemion/Wrye-Mash-Polemos/blob/master/Mopy/images/repack.jpg "Repack")
 
 *   **Refresh**: Refreshes all info for selected packages. Useful for updating info when package has been modified outside of Mash.
 *   **Move To...**: Moves selected packages(s) to specified position. If multiple packages are active, they'll retain their relative order, but move as a block to the selected position.
@@ -609,7 +609,7 @@ _The following commands are available by clicking the various menu options in th
 
 * * *
 
-![](images/mods.jpg)
+![](https://github.com/polemion/Wrye-Mash-Polemos/blob/master/Mopy/images/mods.jpg)
 
 **Mods List**  
 **Sorting**
@@ -677,7 +677,7 @@ For more information, see [Mod Updating](#ModUpdating) below.
 
 <span style="color: rgb(51, 51, 255);">**BSA Archives mini Tab**</span>  
 
-![](images/bsas.jpg)
+![](https://github.com/polemion/Wrye-Mash-Polemos/blob/master/Mopy/images/bsas.jpg)
 
 _In this mini tab you are able to register/unregister and order any BSA archives in your Morrowind Installation. You may use the mouse or the keyboard._
 
@@ -926,7 +926,7 @@ _See Doubling._
 
 * * *
 
-![](images/saves.jpg)
+![](https://github.com/polemion/Wrye-Mash-Polemos/blob/master/Mopy/images/saves.jpg)
 
 <span style="color: rgb(51, 51, 255);">**Saves List**</span>
 
@@ -1027,7 +1027,7 @@ _Same as for Mods Tab: File Commands above. Except... Hide has been replaced wit
 
 * * *
 
-![](images/screenshots.jpg)
+![](https://github.com/polemion/Wrye-Mash-Polemos/blob/master/Mopy/images/screenshots.jpg)
 
 ###### _Polemos beloved bike..._
 
@@ -1048,7 +1048,7 @@ _Same as for Mods Tab: File Commands above. Except... Hide has been replaced wit
 
 <span style="color: rgb(204, 102, 0);"></span>
 
-![](images/doc-browser.jpg)
+![](https://github.com/polemion/Wrye-Mash-Polemos/blob/master/Mopy/images/doc-browser.jpg)
 
 _You can easily and quickly scan through your mod's document files (readme's) from the Doc Browser window. Supported doc types: text files, html and mht (html archives)._
 
